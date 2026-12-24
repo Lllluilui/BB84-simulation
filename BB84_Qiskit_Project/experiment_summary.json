@@ -1,0 +1,11 @@
+{
+  "protocol": "BB84",
+  "simulator": "Qiskit AerSimulator",
+  "qiskit_version": "2.6.3",
+  "raw_bits": 2000,
+  "sifted_bits": 1014,
+  "qber": 0.0,
+  "ec_leakage_bits": 13,
+  "final_key_length": 459,
+  "key_match": true
+}
